@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Join Chat</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+</head>
+<body>
+<div class="bg-blur"></div>
+<div class="particles"></div>
+<div class="login-wrapper">
+
+    <div class="login-box">
+
+        <h1>🚀 NeoChat</h1>
+        <p>Private • Secure • Stylish</p>
+
+        <div class="input-box">
+            <input type="text" id="username" placeholder="Enter your name">
+        </div>
+
+        <div class="input-box">
+            <input type="text" id="room" placeholder="Enter Room ID">
+        </div>
+
+        <button onclick="joinChat()" class="join-btn">
+            Join Chat →
+        </button>
+
+    </div>
+
+</div>
+
+<script>
+function joinChat() {
+    const username = document.getElementById("username").value;
+    const room = document.getElementById("room").value;
+
+    if (!username || !room) {
+        alert("Please fill all fields");
+        return;
+    }
+
+    window.location.href = `chat.html?username=${username}&room=${room}`;
+}
+</script>
+
+</body>
+</html>
